@@ -1,0 +1,12 @@
+
+
+namespace IMAGEBMP
+{
+
+
+class bmp
+{
+
+};
+
+}
