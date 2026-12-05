@@ -1,12 +1,31 @@
 
+#include<string>
+#include<iostream>
+#include <sstream>
+#include<cassert>
+#include "bmp.h"
 
-namespace IMAGEBMP
-{
+using namespace std;
 
+using namespace Bmp;
 
 class bmp
 {
 
-};
+public :
+    bool valideNomChemin (string p_cheminFichier) const ;
+    void openPictur(string p_cheminFichier) ; 
+    
+    void savePictur() const;
+    void callMethod() const;
 
-}
+
+
+protected :
+    string  m_cheminFichier;
+    int ;
+    int ;
+    int ;
+
+
+};

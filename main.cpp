@@ -4,5 +4,13 @@
 #include<cassert>
 
 #include "bmp.h"
+#include "image.h"
 
-using namespace IMAGEBMP;
+using namespace std;
+using namespace Bmp;
+
+int 
+main()
+{
+    cout << " entre un lien vers votre image"<< endl;
+}
