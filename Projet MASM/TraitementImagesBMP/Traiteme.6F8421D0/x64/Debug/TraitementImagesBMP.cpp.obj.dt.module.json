@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Traiteme.6F8421D0\\x64\\Debug\\TraitementImagesBMP.obj",
+            "outputs": [
+                "Traiteme.6F8421D0\\x64\\Debug\\TraitementImagesBMP.cpp.obj.dt.module.json",
+                "Traiteme.6F8421D0\\x64\\Debug\\TraitementImagesBMP.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

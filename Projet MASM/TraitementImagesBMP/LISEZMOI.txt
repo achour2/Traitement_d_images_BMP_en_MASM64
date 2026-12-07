@@ -1,0 +1,18 @@
+TRAITEMENT D'IMAGES BMP - C++ ET MASM64
+
+Ouvrir TraitementImagesBMP.sln dans Visual Studio.
+Choisir la plateforme x64, puis compiler et exécuter.
+
+Le programme accepte les BMP non compressés de 24 ou 32 bits.
+Il demande le chemin d'une image BMP au démarrage.
+
+Choix disponibles :
+1. Ouvrir une autre image.
+4. Appliquer la symétrie horizontale (traitement des pixels en MASM64).
+   Un aperçu temporaire est écrit en C++ et ouvert automatiquement.
+5. Enregistrer l'image actuelle sous un nouveau nom (C++).
+0. Quitter.
+
+Les octets d'en-tête et de remplissage des lignes BMP sont conservés.
+L'assembleur traite uniquement les pixels et utilise la convention d'appel
+Windows x64. Il sauvegarde et restaure les registres non volatils qu'il utilise.
