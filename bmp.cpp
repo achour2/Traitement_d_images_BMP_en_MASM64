@@ -7,11 +7,11 @@
 #include <shellapi.h>
 #include "bmp.h"
 using namespace std;
-//using namespace util;
+using namespace util;
 
 namespace Bmp
 {
-bool Bmp::valideNomChemin (string p_cheminFichier) 
+bool bmp::valideNomChemin (string p_cheminFichier) 
 {
     if (p_cheminFichier.empty())
     {
@@ -51,7 +51,7 @@ bool Bmp::valideNomChemin (string p_cheminFichier)
 
 
 
-void Bmp::openPictur(string p_cheminFichier)  
+void bmp::openPictur(string& p_cheminFichier)  
 {
     while (!valideNomChemin(p_cheminFichier))
     {
@@ -76,11 +76,11 @@ void Bmp::openPictur(string p_cheminFichier)
     
 }
 
- void  Bmp::savePictur() 
+ void  bmp::savePictur() 
     {
-
+        cout << " entre le chemin de sauvegarde du fichier avec le nom du fichier et l'extension .bmp : " << endl; 
     }
- bmp Bmp::printPictur() 
+ bmp bmp::printPictur() 
  {
     return ;
  }

@@ -13,19 +13,19 @@ class bmp
 {
 
 public :
-    bool valideNomChemin (string p_cheminFichier) const ;
+    bool valideNomChemin(string& p_cheminFichier) const ;
     void openPictur(string p_cheminFichier) ; 
     
-    void savePictur() const;
+    void savePictur(string p_cheminFichier) ;
     void callMethod() const;
 
 
 
 protected :
     string  m_cheminFichier;
-    int ;
-    int ;
-    int ;
+   // int ;
+    //int ;
+    //int ;
 
 
 };
