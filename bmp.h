@@ -2,6 +2,7 @@
 #include<string>
 #include<iostream>
 #include <sstream>
+#include<fstream>
 #include<cassert>
 #include "bmp.h"
 
@@ -14,10 +15,12 @@ class bmp
 
 public :
     bool valideNomChemin(string& p_cheminFichier) const ;
-    void openPictur(string p_cheminFichier) ; 
+    void openPictur(const string& p_cheminFichier) ; 
     
-    void savePictur(string p_cheminFichier) ;
-    void callMethod() const;
+    bool lireFichierBinaire (const string& p_cheminFichier);
+    void ecriureBMP ( string& p_cheminFichier);
+    void savePictur(string& p_cheminFichier) ;
+    
 
 
 
