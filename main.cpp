@@ -59,6 +59,14 @@ main()
         cin.ignore(numeric_limits<streamsize>::max(), '\n');
         bmp maBMP;
         getline(cin, cheminFichier);
+
+        while(!lireFichierBinaire(cheminFichier) or !valideNomChemin(cheminFichier) )
+            {
+                cout << " entre un lien vers une image valide !"<< endl;
+                cin.ignore(numeric_limits<streamsize>::max(), '\n');
+            
+                getline(cin, cheminFichier); 
+            }
         maBMP.openPictur(cheminFichier);
 
         int i = cheminFichier.length();
@@ -95,6 +103,14 @@ main()
                 cin.ignore(numeric_limits<streamsize>::max(), '\n');
             
                 getline(cin, cheminFichier);
+
+                while(!lireFichierBinaire(cheminFichier) or !valideNomChemin(cheminFichier) )
+                {
+                    cout << " entre un lien vers une image valide !"<< endl;
+                    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+            
+                    getline(cin, cheminFichier); 
+                }
                 maBMP.openPictur(cheminFichier);
 
 
