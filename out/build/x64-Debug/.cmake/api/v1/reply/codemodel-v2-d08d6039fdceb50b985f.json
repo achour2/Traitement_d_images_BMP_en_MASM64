@@ -1,0 +1,60 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "TraitementBMP",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "TraitementBMP::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-TraitementBMP-Debug-68b82b776c1584f9507b.json",
+					"name" : "TraitementBMP",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/RASANDIMANANA Tafita/Documents/Uqar-T3/Infrastrucuture de programmation/Traitement_d_images_BMP_en_MASM64/out/build/x64-Debug",
+		"source" : "C:/Users/RASANDIMANANA Tafita/Documents/Uqar-T3/Infrastrucuture de programmation/Traitement_d_images_BMP_en_MASM64"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

@@ -1,0 +1,3 @@
+C:/Users/RASANDIMANANA Tafita/Documents/Uqar-T3/Infrastrucuture de programmation/Traitement_d_images_BMP_en_MASM64/out/build/x64-Debug/CMakeFiles/TraitementBMP.dir
+C:/Users/RASANDIMANANA Tafita/Documents/Uqar-T3/Infrastrucuture de programmation/Traitement_d_images_BMP_en_MASM64/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+C:/Users/RASANDIMANANA Tafita/Documents/Uqar-T3/Infrastrucuture de programmation/Traitement_d_images_BMP_en_MASM64/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir
